@@ -1,0 +1,480 @@
+/* ========================================
+   BARANGAYCONNECT - REQUEST STATUS TIMELINE
+======================================== */
+
+.status-timeline-card {
+  min-width: 0;
+  padding: 26px;
+
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+/* Timeline Heading */
+
+.status-timeline-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding-bottom: 20px;
+  margin-bottom: 22px;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.status-timeline-heading-icon {
+  width: 48px;
+  height: 48px;
+
+  display: grid;
+  place-items: center;
+
+  background: var(--primary-light);
+  color: var(--primary);
+
+  border-radius: 11px;
+  flex-shrink: 0;
+}
+
+.status-timeline-heading h2 {
+  font-size: 17px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.status-timeline-heading p {
+  font-size: 11px;
+}
+
+/* Progress Overview */
+
+.status-timeline-overview {
+  padding: 20px;
+  margin-bottom: 30px;
+
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.status-timeline-progress-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  margin-bottom: 16px;
+}
+
+.status-timeline-progress-heading span {
+  display: block;
+
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 600;
+
+  margin-bottom: 6px;
+}
+
+.status-timeline-progress-heading div strong {
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.status-timeline-percentage {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.status-timeline-percentage.amber {
+  color: #b45309;
+}
+
+.status-timeline-percentage.green {
+  color: #047857;
+}
+
+.status-timeline-percentage.purple {
+  color: #7c3aed;
+}
+
+.status-timeline-percentage.neutral {
+  color: #64748b;
+}
+
+/* Progress Bar */
+
+.status-timeline-progress-track {
+  width: 100%;
+  height: 10px;
+
+  background: #e2e8f0;
+  border-radius: 50px;
+
+  overflow: hidden;
+}
+
+.status-timeline-progress-fill {
+  height: 100%;
+  border-radius: 50px;
+
+  transition: width 0.5s ease;
+}
+
+.status-timeline-progress-fill.amber {
+  background: linear-gradient(
+    90deg,
+    #d97706,
+    #fbbf24
+  );
+}
+
+.status-timeline-progress-fill.green {
+  background: linear-gradient(
+    90deg,
+    #047857,
+    #10b981
+  );
+}
+
+.status-timeline-progress-fill.purple {
+  background: linear-gradient(
+    90deg,
+    #7c3aed,
+    #a78bfa
+  );
+}
+
+.status-timeline-progress-fill.neutral {
+  background: #94a3b8;
+}
+
+.status-timeline-overview > p {
+  margin-top: 12px;
+  font-size: 11px;
+}
+
+/* Timeline List */
+
+.status-timeline-list {
+  list-style: none;
+}
+
+.status-timeline-stage {
+  position: relative;
+
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+
+  padding-bottom: 26px;
+}
+
+.status-timeline-stage:last-child {
+  padding-bottom: 0;
+}
+
+/* Stage Connectors */
+
+.status-timeline-stage:not(:last-child)::after {
+  content: "";
+
+  position: absolute;
+
+  top: 48px;
+  bottom: 0;
+  left: 23px;
+
+  width: 2px;
+
+  background: #e2e8f0;
+}
+
+.status-timeline-stage.completed::after {
+  background: #6ee7b7;
+}
+
+/* Stage Icons */
+
+.status-timeline-stage-icon {
+  position: relative;
+  z-index: 1;
+
+  width: 48px;
+  height: 48px;
+
+  display: grid;
+  place-items: center;
+
+  border: 1px solid;
+  border-radius: 50%;
+
+  flex-shrink: 0;
+}
+
+/* Completed Stage */
+
+.status-timeline-stage.completed
+.status-timeline-stage-icon {
+  background: #d1fae5;
+  color: #047857;
+  border-color: #a7f3d0;
+}
+
+/* Current Pending Stage */
+
+.status-timeline-stage.current.amber
+.status-timeline-stage-icon {
+  background: #fef3c7;
+  color: #b45309;
+  border-color: #fcd34d;
+
+  box-shadow: 0 0 0 5px #fffbeb;
+}
+
+/* Current Approved Stage */
+
+.status-timeline-stage.current.green
+.status-timeline-stage-icon {
+  background: #d1fae5;
+  color: #047857;
+  border-color: #34d399;
+
+  box-shadow: 0 0 0 5px #ecfdf5;
+}
+
+/* Upcoming Stage */
+
+.status-timeline-stage.upcoming
+.status-timeline-stage-icon {
+  background: #f1f5f9;
+  color: #94a3b8;
+  border-color: #e2e8f0;
+}
+
+/* Stage Content */
+
+.status-timeline-stage-content {
+  flex: 1;
+  min-width: 0;
+
+  padding: 15px;
+
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+}
+
+.status-timeline-stage.completed
+.status-timeline-stage-content {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.status-timeline-stage.current.amber
+.status-timeline-stage-content {
+  background: #fffbeb;
+  border-color: #fde68a;
+}
+
+.status-timeline-stage.current.green
+.status-timeline-stage-content {
+  background: #ecfdf5;
+  border-color: #6ee7b7;
+}
+
+/* Stage Labels */
+
+.status-timeline-stage-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  margin-bottom: 10px;
+}
+
+.status-timeline-stage-number {
+  color: var(--text-secondary);
+
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.status-timeline-stage-label {
+  padding: 4px 9px;
+
+  background: #e2e8f0;
+  color: #64748b;
+
+  border-radius: 50px;
+
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.status-timeline-stage.completed
+.status-timeline-stage-label {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.status-timeline-stage.current.amber
+.status-timeline-stage-label {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-timeline-stage.current.green
+.status-timeline-stage-label {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status-timeline-stage-content h3 {
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.status-timeline-stage-content p {
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.status-timeline-stage.upcoming h3 {
+  color: #64748b;
+}
+
+/* Timeline Legend */
+
+.status-timeline-legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  padding: 20px 0;
+  margin-top: 22px;
+
+  border-top: 1px solid var(--border);
+}
+
+.status-timeline-legend > div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: var(--text-secondary);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.timeline-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.timeline-legend-dot.completed {
+  background: #10b981;
+}
+
+.timeline-legend-dot.current {
+  background: #f59e0b;
+}
+
+.timeline-legend-dot.upcoming {
+  background: #cbd5e1;
+}
+
+/* Disclaimer */
+
+.status-timeline-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  padding: 16px;
+
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+}
+
+.status-timeline-disclaimer svg {
+  color: #2563eb;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.status-timeline-disclaimer p {
+  color: #475569;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .status-timeline-card {
+    padding: 18px;
+  }
+
+  .status-timeline-heading h2 {
+    font-size: 15px;
+  }
+
+  .status-timeline-overview {
+    padding: 16px;
+  }
+
+  .status-timeline-stage {
+    gap: 12px;
+  }
+
+  .status-timeline-stage-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .status-timeline-stage-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .status-timeline-stage:not(:last-child)::after {
+    top: 40px;
+    left: 19px;
+  }
+
+  .status-timeline-stage-content {
+    padding: 12px;
+  }
+
+  .status-timeline-stage-content h3 {
+    font-size: 13px;
+  }
+
+  .status-timeline-percentage {
+    font-size: 24px;
+  }
+
+  .status-timeline-legend {
+    gap: 12px;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .status-timeline-progress-fill {
+    transition: none;
+  }
+}

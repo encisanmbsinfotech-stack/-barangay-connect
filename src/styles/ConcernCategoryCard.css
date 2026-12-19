@@ -1,0 +1,140 @@
+/* ========================================
+   BARANGAYCONNECT - CONCERN CATEGORY CARD
+======================================== */
+
+.concern-category-card {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  padding: 25px;
+
+  background: white;
+
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-sm);
+
+  transition: var(--transition);
+}
+
+.concern-category-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: #a7f3d0;
+}
+
+/* Category Icon */
+
+.concern-category-card-icon {
+  display: grid;
+  place-items: center;
+
+  width: 60px;
+  height: 60px;
+
+  margin-bottom: 20px;
+
+  border-radius: 15px;
+}
+
+/* Category Colors */
+
+.concern-category-card-icon.green {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.concern-category-card-icon.amber {
+  background: #fffbeb;
+  color: #d97706;
+}
+
+.concern-category-card-icon.blue {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.concern-category-card-icon.cyan {
+  background: #ecfeff;
+  color: #0891b2;
+}
+
+.concern-category-card-icon.purple {
+  background: #f5f3ff;
+  color: #7c3aed;
+}
+
+.concern-category-card-icon.red {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+/* Card Content */
+
+.concern-category-card h3 {
+  font-size: 17px;
+  font-weight: 800;
+
+  margin-bottom: 12px;
+}
+
+.concern-category-card p {
+  flex: 1;
+
+  font-size: 13px;
+  line-height: 1.9;
+
+  margin-bottom: 23px;
+}
+
+/* Category Action */
+
+.concern-category-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  padding: 15px 0 0;
+
+  background: transparent;
+  color: var(--primary);
+
+  border: none;
+  border-top: 1px solid var(--border);
+
+  font-size: 12px;
+  font-weight: 800;
+
+  text-align: left;
+}
+
+.concern-category-action:hover {
+  color: var(--primary-dark);
+}
+
+.concern-category-action svg {
+  flex-shrink: 0;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .concern-category-card {
+    padding: 20px;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .concern-category-card {
+    transition: none;
+  }
+
+  .concern-category-card:hover {
+    transform: none;
+  }
+}

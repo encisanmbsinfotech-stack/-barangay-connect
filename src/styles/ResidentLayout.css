@@ -1,0 +1,45 @@
+/* ========================================
+   BARANGAYCONNECT - RESIDENT LAYOUT
+======================================== */
+
+.resident-layout {
+  min-height: 100vh;
+  background: var(--background);
+}
+
+/* Main Resident Area */
+
+.resident-main {
+  min-height: 100vh;
+  min-width: 0;
+  margin-left: 270px;
+}
+
+/* Dynamic Page Content */
+
+.resident-content {
+  width: 100%;
+  max-width: 1600px;
+  margin-inline: auto;
+  padding: 30px;
+}
+
+/* Tablet */
+
+@media (max-width: 960px) {
+  .resident-main {
+    margin-left: 0;
+  }
+
+  .resident-content {
+    padding: 24px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .resident-content {
+    padding: 20px 16px;
+  }
+}

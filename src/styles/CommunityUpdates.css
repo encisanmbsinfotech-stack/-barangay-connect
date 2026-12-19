@@ -1,0 +1,429 @@
+/* ========================================
+   BARANGAYCONNECT - COMMUNITY UPDATES
+======================================== */
+
+.dashboard-community {
+  margin-top: 30px;
+}
+
+/* Section Heading */
+
+.community-section-heading {
+  margin-bottom: 20px;
+}
+
+.community-section-heading h2 {
+  color: var(--text-primary);
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  margin-bottom: 5px;
+}
+
+.community-section-heading p {
+  font-size: 13px;
+}
+
+/* Community Panels */
+
+.community-panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.community-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+/* Panel Header */
+
+.community-panel-header {
+  padding: 22px;
+  border-bottom: 1px solid var(--border);
+}
+
+.community-panel-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.community-header-icon {
+  width: 46px;
+  height: 46px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 11px;
+  flex-shrink: 0;
+}
+
+.community-header-icon.green {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.community-header-icon.blue {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.community-panel-title h3 {
+  font-size: 15px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.community-panel-title p {
+  font-size: 11px;
+}
+
+/* Announcement List */
+
+.community-announcement-list {
+  padding: 8px 20px;
+  flex: 1;
+}
+
+.community-announcement-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding: 20px 0;
+
+  border-bottom: 1px solid var(--border);
+
+  transition: var(--transition);
+}
+
+.community-announcement-item:last-child {
+  border-bottom: none;
+}
+
+/* Announcement Icons */
+
+.community-announcement-icon {
+  width: 52px;
+  height: 52px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.community-announcement-icon.green {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.community-announcement-icon.blue {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.community-announcement-icon.orange {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+/* Announcement Content */
+
+.community-announcement-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.community-category {
+  display: inline-block;
+
+  padding: 3px 8px;
+  margin-bottom: 6px;
+
+  border-radius: 50px;
+
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.community-category.green {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.community-category.blue {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.community-category.orange {
+  background: #fffbeb;
+  color: #b45309;
+}
+
+.community-announcement-content h4 {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.community-announcement-date {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.community-announcement-arrow {
+  color: #94a3b8;
+  flex-shrink: 0;
+
+  transition: var(--transition);
+}
+
+.community-announcement-item:hover h4 {
+  color: var(--primary);
+}
+
+.community-announcement-item:hover
+.community-announcement-arrow {
+  color: var(--primary);
+  transform: translateX(3px);
+}
+
+/* Barangay Office Content */
+
+.community-office-content {
+  padding: 20px;
+  flex: 1;
+}
+
+/* Office Banner */
+
+.community-office-banner {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  padding: 20px;
+  margin-bottom: 22px;
+
+  background: linear-gradient(
+    120deg,
+    #064e3b,
+    #047857
+  );
+
+  color: white;
+  border-radius: 12px;
+}
+
+.community-office-banner svg {
+  color: #a7f3d0;
+  flex-shrink: 0;
+}
+
+.community-office-banner h3 {
+  color: white;
+  font-size: 17px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.community-office-banner p {
+  color: #d1fae5;
+  font-size: 11px;
+}
+
+/* Office Information Rows */
+
+.community-office-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  margin-bottom: 18px;
+}
+
+.community-office-row:last-child {
+  margin-bottom: 0;
+}
+
+.community-office-icon {
+  width: 36px;
+  height: 36px;
+
+  display: grid;
+  place-items: center;
+
+  background: var(--primary-light);
+  color: var(--primary);
+
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+
+.community-office-row h4 {
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.community-office-row p {
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+/* Panel Footer */
+
+.community-panel-footer {
+  padding: 17px 22px;
+
+  background: #f8fafc;
+  border-top: 1px solid var(--border);
+}
+
+.community-view-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.community-view-link:hover {
+  color: var(--primary-dark);
+  text-decoration: underline;
+}
+
+/* Prototype Notice */
+
+.dashboard-prototype-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  padding: 18px 20px;
+  margin-top: 26px;
+
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+}
+
+.dashboard-prototype-notice > svg {
+  color: #2563eb;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.dashboard-prototype-notice strong {
+  display: block;
+
+  color: #1e40af;
+  font-size: 12px;
+  font-weight: 700;
+
+  margin-bottom: 5px;
+}
+
+.dashboard-prototype-notice p {
+  color: #475569;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* Smaller Desktop */
+
+@media (max-width: 1150px) {
+  .community-panels {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .dashboard-community {
+    margin-top: 24px;
+  }
+
+  .community-section-heading h2 {
+    font-size: 19px;
+  }
+
+  .community-panels {
+    gap: 16px;
+  }
+
+  .community-panel-header {
+    padding: 16px;
+  }
+
+  .community-panel-title h3 {
+    font-size: 13px;
+  }
+
+  .community-panel-title p {
+    font-size: 10px;
+  }
+
+  .community-announcement-list {
+    padding: 5px 16px;
+  }
+
+  .community-announcement-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .community-announcement-content h4 {
+    font-size: 12px;
+  }
+
+  .community-office-content {
+    padding: 16px;
+  }
+
+  .community-panel-footer {
+    padding: 16px;
+  }
+
+  .dashboard-prototype-notice {
+    padding: 15px;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .community-announcement-item,
+  .community-announcement-arrow {
+    transition: none;
+  }
+
+  .community-announcement-item:hover
+  .community-announcement-arrow {
+    transform: none;
+  }
+}

@@ -1,0 +1,258 @@
+/* ========================================
+   BARANGAYCONNECT - STATISTICS CARDS
+======================================== */
+
+.dashboard-statistics {
+  margin-top: 30px;
+}
+
+/* Section Heading */
+
+.stats-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+
+  margin-bottom: 20px;
+}
+
+.stats-section-heading h2 {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  margin-bottom: 5px;
+}
+
+.stats-section-heading p {
+  font-size: 13px;
+}
+
+.stats-view-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+.stats-view-link:hover {
+  color: var(--primary-dark);
+  text-decoration: underline;
+}
+
+/* Statistics Grid */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* Statistics Card */
+
+.stat-card {
+  position: relative;
+  overflow: hidden;
+
+  padding: 22px;
+
+  background: var(--white);
+
+  border: 1px solid var(--border);
+  border-radius: 15px;
+
+  box-shadow: var(--shadow-sm);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Colored Top Borders */
+
+.stat-card.blue {
+  border-top: 3px solid #3b82f6;
+}
+
+.stat-card.amber {
+  border-top: 3px solid #f59e0b;
+}
+
+.stat-card.green {
+  border-top: 3px solid #10b981;
+}
+
+.stat-card.purple {
+  border-top: 3px solid #8b5cf6;
+}
+
+/* Card Top */
+
+.stat-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  margin-bottom: 20px;
+}
+
+/* Icon Container */
+
+.stat-icon {
+  width: 48px;
+  height: 48px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.stat-icon.blue {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.stat-icon.amber {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.stat-icon.green {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.stat-icon.purple {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+/* Sample Badge */
+
+.stat-sample-badge {
+  padding: 4px 8px;
+
+  background: var(--background);
+  color: var(--text-secondary);
+
+  border: 1px solid var(--border);
+  border-radius: 50px;
+
+  font-size: 9px;
+  font-weight: 600;
+}
+
+/* Statistics Value */
+
+.stat-value {
+  color: var(--text-primary);
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.2;
+
+  margin-bottom: 10px;
+}
+
+.stat-card h3 {
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 700;
+
+  margin-bottom: 6px;
+}
+
+.stat-card p {
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Smaller Desktop */
+
+@media (max-width: 1250px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .dashboard-statistics {
+    margin-top: 24px;
+  }
+
+  .stats-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .stats-section-heading h2 {
+    font-size: 19px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .stat-card {
+    padding: 16px;
+  }
+
+  .stat-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .stat-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .stat-value {
+    font-size: 30px;
+  }
+
+  .stat-card h3 {
+    font-size: 12px;
+  }
+
+  .stat-sample-badge {
+    display: none;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 360px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .stat-card {
+    transition: none;
+  }
+
+  .stat-card:hover {
+    transform: none;
+  }
+}

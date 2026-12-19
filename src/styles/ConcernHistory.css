@@ -1,0 +1,388 @@
+/* ========================================
+   BARANGAYCONNECT - CONCERN HISTORY
+======================================== */
+
+/* Reuse Existing Concern Styles */
+
+@import "./CommunityConcerns.css";
+@import "./ConcernSubmission.css";
+
+/* History Banner */
+
+.concern-history-banner {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+
+  padding: 38px;
+
+  background: linear-gradient(
+    120deg,
+    #064e3b,
+    #047857,
+    #059669
+  );
+
+  border-radius: 20px;
+  box-shadow: var(--shadow-md);
+
+  overflow: hidden;
+}
+
+.concern-history-decoration {
+  position: absolute;
+
+  right: -35px;
+  bottom: -60px;
+
+  color: rgba(255, 255, 255, 0.09);
+
+  transform: rotate(-15deg);
+  pointer-events: none;
+}
+
+.concern-history-banner-content {
+  position: relative;
+  z-index: 1;
+
+  max-width: 650px;
+}
+
+.concern-history-banner-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 7px 13px;
+  margin-bottom: 18px;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50px;
+
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.concern-history-banner h1 {
+  color: white;
+
+  font-size: clamp(27px, 4vw, 37px);
+  font-weight: 800;
+
+  margin-bottom: 15px;
+}
+
+.concern-history-banner-content > p {
+  color: #d1fae5;
+
+  font-size: 14px;
+  line-height: 1.9;
+
+  margin-bottom: 24px;
+}
+
+.concern-history-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  padding: 13px 20px;
+
+  background: white;
+  color: var(--primary);
+
+  border-radius: 10px;
+
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.concern-history-submit:hover {
+  background: #d1fae5;
+}
+
+.concern-history-banner-icon {
+  position: relative;
+  z-index: 1;
+
+  display: grid;
+  place-items: center;
+
+  width: 120px;
+  height: 120px;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 25px;
+
+  flex-shrink: 0;
+}
+
+/* Statistics */
+
+.concern-history-statistics {
+  margin-top: 32px;
+}
+
+/* Academic Notice */
+
+.concern-history-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  padding: 20px;
+  margin-top: 25px;
+
+  background: #eff6ff;
+
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+}
+
+.concern-history-notice > svg {
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.concern-history-notice strong {
+  display: block;
+
+  color: #1e40af;
+  font-size: 13px;
+
+  margin-bottom: 7px;
+}
+
+.concern-history-notice p {
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* Invalid Concern */
+
+.concern-history-invalid {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+
+  padding: 20px;
+  margin-top: 25px;
+
+  background: #fffbeb;
+
+  border: 1px solid #fde68a;
+  border-radius: 12px;
+}
+
+.concern-history-invalid > svg {
+  color: #d97706;
+  flex-shrink: 0;
+}
+
+.concern-history-invalid > div {
+  flex: 1;
+}
+
+.concern-history-invalid strong {
+  display: block;
+
+  color: #92400e;
+  font-size: 13px;
+
+  margin-bottom: 6px;
+}
+
+.concern-history-invalid p {
+  font-size: 12px;
+}
+
+.concern-history-invalid a {
+  font-size: 11px;
+  flex-shrink: 0;
+}
+
+/* Temporary Detail Preview */
+
+.concern-history-detail-preview {
+  margin-top: 26px;
+
+  background: white;
+
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-sm);
+
+  overflow: hidden;
+}
+
+.concern-history-detail-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  padding: 28px;
+
+  background: linear-gradient(
+    120deg,
+    #064e3b,
+    #047857
+  );
+}
+
+.concern-history-detail-icon {
+  display: grid;
+  place-items: center;
+
+  width: 65px;
+  height: 65px;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+
+  border-radius: 15px;
+  flex-shrink: 0;
+}
+
+.concern-history-detail-header > div:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+}
+
+.concern-history-detail-header > div:nth-child(2) > span {
+  color: #a7f3d0;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.concern-history-detail-header h2 {
+  color: white;
+
+  font-size: clamp(20px, 3vw, 26px);
+
+  margin: 7px 0;
+
+  overflow-wrap: anywhere;
+}
+
+.concern-history-detail-header p {
+  color: #d1fae5;
+  font-size: 12px;
+}
+
+.concern-history-detail-body {
+  padding: 28px;
+}
+
+.concern-history-detail-meta {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 18px;
+
+  margin-bottom: 28px;
+}
+
+.concern-history-detail-meta > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  padding: 18px;
+
+  background: var(--background);
+
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.concern-history-detail-meta svg {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.concern-history-detail-meta span {
+  display: block;
+
+  color: var(--text-secondary);
+  font-size: 11px;
+
+  margin-bottom: 6px;
+}
+
+.concern-history-detail-meta strong {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.concern-history-detail-body h3 {
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.concern-history-detail-body > p {
+  font-size: 13px;
+  line-height: 1.9;
+
+  overflow-wrap: anywhere;
+}
+
+.concern-history-detail-body > a {
+  margin-top: 25px;
+  font-size: 12px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .concern-history-banner {
+    padding: 25px;
+  }
+
+  .concern-history-banner-icon {
+    display: none;
+  }
+
+  .concern-history-submit {
+    width: 100%;
+  }
+
+  .concern-history-invalid {
+    flex-wrap: wrap;
+  }
+
+  .concern-history-detail-header {
+    flex-wrap: wrap;
+    padding: 20px;
+  }
+
+  .concern-history-detail-header > div:nth-child(2) {
+    flex-basis: calc(100% - 83px);
+  }
+
+  .concern-history-detail-body {
+    padding: 20px;
+  }
+
+  .concern-history-detail-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .concern-history-detail-body > a {
+    width: 100%;
+  }
+}

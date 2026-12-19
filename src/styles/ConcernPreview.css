@@ -1,0 +1,293 @@
+/* ========================================
+   BARANGAYCONNECT - CONCERN PREVIEW
+======================================== */
+
+.concern-preview-banner {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  padding: 30px;
+  margin: 25px 0;
+
+  background: linear-gradient(
+    120deg,
+    #064e3b,
+    #047857,
+    #059669
+  );
+
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.concern-preview-banner-icon {
+  display: grid;
+  place-items: center;
+
+  width: 75px;
+  height: 75px;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 18px;
+
+  flex-shrink: 0;
+}
+
+.concern-preview-banner-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.concern-preview-banner-content > span {
+  color: #a7f3d0;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.concern-preview-banner-content h2 {
+  color: white;
+
+  font-size: clamp(20px, 3vw, 27px);
+
+  margin: 8px 0;
+
+  overflow-wrap: anywhere;
+}
+
+.concern-preview-banner-content p {
+  color: #d1fae5;
+  font-size: 13px;
+}
+
+/* Status Notice */
+
+.concern-preview-status {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  padding: 20px;
+  margin-bottom: 25px;
+
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+}
+
+.concern-preview-status svg {
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.concern-preview-status strong {
+  display: block;
+  color: #1e40af;
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+.concern-preview-status p {
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* Preview Layout */
+
+.concern-preview-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.8fr)
+    minmax(0, 1fr);
+
+  align-items: start;
+  gap: 25px;
+}
+
+.concern-preview-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  min-width: 0;
+}
+
+/* Information Cards */
+
+.concern-preview-card {
+  min-width: 0;
+  padding: 26px;
+
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.concern-preview-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding-bottom: 20px;
+  margin-bottom: 10px;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.concern-preview-card-heading svg {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.concern-preview-card-heading h2 {
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.concern-preview-fields > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+
+  padding: 17px 0;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.concern-preview-fields > div:last-child {
+  border-bottom: none;
+}
+
+.concern-preview-fields > div > span:first-child {
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.concern-preview-fields strong {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.concern-preview-fields p {
+  font-size: 13px;
+  line-height: 1.9;
+
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* Temporary Preview Notice */
+
+.concern-preview-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  padding: 20px;
+
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+}
+
+.concern-preview-disclaimer svg {
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.concern-preview-disclaimer strong {
+  display: block;
+  color: #1e40af;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.concern-preview-disclaimer p {
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* Navigation Actions */
+
+.concern-preview-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  padding: 24px;
+  margin-top: 25px;
+
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.concern-preview-actions a {
+  font-size: 12px;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 1100px) {
+  .concern-preview-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .concern-preview-banner {
+    flex-wrap: wrap;
+    padding: 22px;
+  }
+
+  .concern-preview-banner-icon {
+    width: 55px;
+    height: 55px;
+  }
+
+  .concern-preview-banner-icon svg {
+    width: 27px;
+    height: 27px;
+  }
+
+  .concern-preview-banner-content {
+    flex-basis: calc(100% - 75px);
+  }
+
+  .concern-preview-card {
+    padding: 19px;
+  }
+
+  .concern-preview-actions {
+    flex-direction: column;
+    padding: 18px;
+  }
+
+  .concern-preview-actions a {
+    width: 100%;
+  }
+}
+
+/* ========================================
+   CONCERN STATUS TIMELINE INTEGRATION
+======================================== */
+
+.concern-preview-timeline {
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 600px) {
+  .concern-preview-timeline {
+    margin-top: 18px;
+    margin-bottom: 18px;
+  }
+}

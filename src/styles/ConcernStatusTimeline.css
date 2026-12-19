@@ -1,0 +1,314 @@
+/* ========================================
+   BARANGAYCONNECT - CONCERN STATUS TIMELINE
+======================================== */
+
+.concern-timeline {
+  padding: 26px;
+
+  background: white;
+
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+/* Heading */
+
+.concern-timeline-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  margin-bottom: 25px;
+}
+
+.concern-timeline-heading-icon {
+  display: grid;
+  place-items: center;
+
+  width: 47px;
+  height: 47px;
+
+  background: var(--primary-light);
+  color: var(--primary);
+
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.concern-timeline-heading h2 {
+  font-size: 17px;
+  font-weight: 800;
+
+  margin-bottom: 5px;
+}
+
+.concern-timeline-heading p {
+  font-size: 12px;
+}
+
+/* Progress Overview */
+
+.concern-timeline-progress {
+  padding: 20px;
+  margin-bottom: 30px;
+
+  background: #f8fafc;
+
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.concern-progress-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 12px;
+}
+
+.concern-progress-heading span {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.concern-progress-heading strong {
+  color: var(--primary);
+
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.concern-progress-track {
+  width: 100%;
+  height: 10px;
+
+  background: #e2e8f0;
+
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.concern-progress-fill {
+  height: 100%;
+
+  border-radius: 20px;
+
+  transition: width 0.3s ease;
+}
+
+.concern-progress-fill.blue {
+  background: #2563eb;
+}
+
+.concern-progress-fill.amber {
+  background: #d97706;
+}
+
+.concern-progress-fill.purple {
+  background: #7c3aed;
+}
+
+.concern-progress-fill.green {
+  background: #16a34a;
+}
+
+.concern-progress-fill.neutral {
+  background: #94a3b8;
+}
+
+.concern-timeline-progress p {
+  margin-top: 13px;
+
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* Timeline List */
+
+.concern-timeline-list {
+  list-style: none;
+}
+
+.concern-timeline-stage {
+  position: relative;
+
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+
+  min-height: 100px;
+
+  padding-bottom: 25px;
+}
+
+.concern-timeline-stage:last-child {
+  min-height: auto;
+  padding-bottom: 0;
+}
+
+/* Connecting Line */
+
+.concern-timeline-stage:not(:last-child)::after {
+  content: "";
+
+  position: absolute;
+
+  top: 43px;
+  bottom: 0;
+  left: 21px;
+
+  width: 2px;
+
+  background: #e2e8f0;
+}
+
+.concern-timeline-stage.completed::after {
+  background: #86efac;
+}
+
+/* Timeline Marker */
+
+.concern-timeline-marker {
+  position: relative;
+  z-index: 1;
+
+  display: grid;
+  place-items: center;
+
+  width: 44px;
+  height: 44px;
+
+  background: #f1f5f9;
+  color: #64748b;
+
+  border: 2px solid #e2e8f0;
+  border-radius: 50%;
+
+  flex-shrink: 0;
+}
+
+.concern-timeline-stage.completed
+.concern-timeline-marker {
+  background: #dcfce7;
+  color: #15803d;
+
+  border-color: #86efac;
+}
+
+.concern-timeline-stage.current
+.concern-timeline-marker {
+  background: var(--primary);
+  color: white;
+
+  border-color: var(--primary);
+
+  box-shadow: 0 0 0 5px #d1fae5;
+}
+
+/* Timeline Content */
+
+.concern-timeline-content {
+  flex: 1;
+  min-width: 0;
+
+  padding: 5px 0;
+}
+
+.concern-timeline-stage-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  margin-bottom: 8px;
+}
+
+.concern-timeline-stage-heading h3 {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.concern-timeline-content p {
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.concern-timeline-stage-label {
+  padding: 4px 9px;
+
+  background: #f1f5f9;
+  color: #64748b;
+
+  border-radius: 20px;
+
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.concern-timeline-stage.completed
+.concern-timeline-stage-label {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.concern-timeline-stage.current
+.concern-timeline-stage-label {
+  background: #d1fae5;
+  color: #047857;
+}
+
+/* Notice */
+
+.concern-timeline-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  padding: 15px;
+  margin-top: 25px;
+
+  background: #eff6ff;
+
+  border: 1px solid #bfdbfe;
+  border-radius: 9px;
+}
+
+.concern-timeline-notice svg {
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.concern-timeline-notice p {
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+  .concern-timeline {
+    padding: 19px;
+  }
+
+  .concern-timeline-progress {
+    padding: 15px;
+  }
+
+  .concern-timeline-stage {
+    gap: 13px;
+  }
+
+  .concern-timeline-stage-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .concern-progress-fill {
+    transition: none;
+  }
+}

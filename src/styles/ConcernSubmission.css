@@ -1,0 +1,714 @@
+/* ========================================
+   BARANGAYCONNECT - CONCERN SUBMISSION
+======================================== */
+
+/* Back Navigation */
+
+.concern-submission-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 0;
+  margin-bottom: 22px;
+
+  background: transparent;
+  color: var(--primary);
+
+  border: none;
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.concern-submission-back:hover {
+  text-decoration: underline;
+}
+
+/* Page Heading */
+
+.concern-submission-heading > span {
+  display: inline-flex;
+
+  padding: 7px 12px;
+  margin-bottom: 14px;
+
+  background: var(--primary-light);
+  color: var(--primary);
+
+  border: 1px solid #a7f3d0;
+  border-radius: 50px;
+
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.concern-submission-heading h1 {
+  font-size: clamp(25px, 4vw, 34px);
+  font-weight: 800;
+
+  margin-bottom: 10px;
+}
+
+.concern-submission-heading p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Academic Notice */
+
+.concern-form-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  padding: 20px;
+  margin-bottom: 25px;
+
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+}
+
+.concern-form-notice > svg {
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.concern-form-notice strong {
+  display: block;
+
+  color: #1e40af;
+  font-size: 13px;
+
+  margin-bottom: 6px;
+}
+
+.concern-form-notice p {
+  color: #475569;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* Main Layout */
+
+.concern-submission-layout {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.8fr)
+    minmax(0, 1fr);
+
+  align-items: start;
+  gap: 25px;
+}
+
+.concern-report-form,
+.concern-form-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  min-width: 0;
+}
+
+/* Form Cards */
+
+.concern-form-card {
+  min-width: 0;
+  padding: 26px;
+
+  background: white;
+
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.concern-form-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.concern-form-heading-icon {
+  display: grid;
+  place-items: center;
+
+  width: 46px;
+  height: 46px;
+
+  background: var(--primary-light);
+  color: var(--primary);
+
+  border-radius: 12px;
+
+  flex-shrink: 0;
+}
+
+.concern-form-card-heading h2 {
+  font-size: 17px;
+  font-weight: 800;
+
+  margin-bottom: 5px;
+}
+
+.concern-form-card-heading p {
+  font-size: 11px;
+}
+
+/* Form Field Layout */
+
+.concern-form-field-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 20px;
+}
+
+.concern-field-full {
+  grid-column: 1 / -1;
+}
+
+.concern-form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.concern-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+
+  min-width: 0;
+}
+
+.concern-form-field label {
+  color: var(--text-primary);
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.concern-required {
+  color: #dc2626;
+}
+
+.concern-optional {
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 400;
+}
+
+/* Input Fields */
+
+.concern-form-field input,
+.concern-form-field select,
+.concern-form-field textarea {
+  width: 100%;
+  min-width: 0;
+
+  padding: 13px 14px;
+
+  background: white;
+  color: var(--text-primary);
+
+  border: 1px solid var(--border);
+  border-radius: 9px;
+
+  font-size: 13px;
+
+  transition: var(--transition);
+}
+
+.concern-form-field input:focus,
+.concern-form-field select:focus,
+.concern-form-field textarea:focus {
+  border-color: var(--primary);
+
+  outline: none;
+
+  box-shadow: 0 0 0 3px #d1fae5;
+}
+
+.concern-form-field input[readonly] {
+  background: #f1f5f9;
+  color: #64748b;
+
+  cursor: default;
+}
+
+.concern-form-field textarea {
+  min-height: 100px;
+  resize: vertical;
+  line-height: 1.8;
+}
+
+.concern-form-field input::placeholder,
+.concern-form-field textarea::placeholder {
+  color: #94a3b8;
+}
+
+.concern-form-field small {
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* Location Input */
+
+.concern-location-input {
+  position: relative;
+}
+
+.concern-location-input > svg {
+  position: absolute;
+
+  left: 13px;
+  top: 50%;
+
+  color: var(--primary);
+
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.concern-location-input input {
+  padding-left: 42px;
+}
+
+/* Character Counters */
+
+.concern-field-footer {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.concern-field-footer small:last-child {
+  flex-shrink: 0;
+}
+
+/* Sample Autofill */
+
+.concern-sample-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 10px 15px;
+  margin-bottom: 24px;
+
+  background: var(--primary-light);
+  color: var(--primary);
+
+  border: 1px solid #a7f3d0;
+  border-radius: 8px;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.concern-sample-button:hover {
+  background: #d1fae5;
+}
+
+/* Declaration */
+
+.concern-declaration {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+
+  padding: 20px;
+
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+
+  cursor: pointer;
+}
+
+.concern-declaration input {
+  width: 18px;
+  height: 18px;
+
+  margin-top: 3px;
+
+  accent-color: var(--primary);
+
+  flex-shrink: 0;
+}
+
+.concern-declaration span {
+  color: #475569;
+
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* Validation Notice */
+
+.concern-validation-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  padding: 18px;
+
+  background: #fef2f2;
+  color: #dc2626;
+
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+}
+
+.concern-validation-notice > svg {
+  flex-shrink: 0;
+}
+
+.concern-validation-notice p {
+  color: #991b1b;
+  font-size: 12px;
+}
+
+/* Form Actions */
+
+.concern-form-actions {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  padding: 22px;
+
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.concern-form-actions button {
+  font-size: 12px;
+}
+
+/* Summary Card */
+
+.concern-form-summary {
+  background: white;
+
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-sm);
+
+  overflow: hidden;
+}
+
+.concern-form-summary-header {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding: 24px;
+
+  background: linear-gradient(
+    120deg,
+    #064e3b,
+    #047857
+  );
+
+  color: white;
+}
+
+.concern-form-summary-header > svg {
+  color: #a7f3d0;
+  flex-shrink: 0;
+}
+
+.concern-form-summary-header h2 {
+  color: white;
+
+  font-size: 17px;
+  font-weight: 800;
+
+  margin-bottom: 5px;
+}
+
+.concern-form-summary-header p {
+  color: #d1fae5;
+  font-size: 11px;
+}
+
+.concern-form-summary-body {
+  padding: 20px;
+}
+
+.concern-summary-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+
+  padding: 15px 0;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.concern-summary-row:last-child {
+  border-bottom: none;
+}
+
+.concern-summary-row > span {
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.concern-summary-row > strong {
+  max-width: 60%;
+
+  color: var(--text-primary);
+
+  font-size: 12px;
+  font-weight: 700;
+
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+/* Reporting Checklist */
+
+.concern-report-checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  list-style: none;
+}
+
+.concern-report-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  color: #475569;
+
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.concern-report-checklist svg {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+/* Emergency Reminder */
+
+.concern-form-emergency {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  padding: 20px;
+
+  background: #fffbeb;
+
+  border: 1px solid #fde68a;
+  border-left: 4px solid #d97706;
+  border-radius: 12px;
+}
+
+.concern-form-emergency > svg {
+  color: #d97706;
+  flex-shrink: 0;
+}
+
+.concern-form-emergency strong {
+  display: block;
+
+  color: #92400e;
+
+  font-size: 13px;
+
+  margin-bottom: 8px;
+}
+
+.concern-form-emergency p {
+  color: #78350f;
+
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* Help Link */
+
+.concern-help-link {
+  width: 100%;
+  font-size: 12px;
+}
+
+/* Temporary Review */
+
+.concern-temporary-review {
+  padding: 35px;
+
+  background: white;
+
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-sm);
+
+  text-align: center;
+}
+
+.concern-temporary-review-icon {
+  display: grid;
+  place-items: center;
+
+  width: 85px;
+  height: 85px;
+
+  margin: 0 auto 22px;
+
+  background: var(--primary-light);
+  color: var(--primary);
+
+  border-radius: 50%;
+}
+
+.concern-temporary-review h2 {
+  font-size: 23px;
+  font-weight: 800;
+
+  margin-bottom: 12px;
+}
+
+.concern-temporary-review > p {
+  font-size: 13px;
+}
+
+.concern-temporary-summary {
+  padding: 24px;
+  margin: 25px 0;
+
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+
+  text-align: left;
+}
+
+.concern-temporary-summary > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+
+  padding: 15px 0;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.concern-temporary-summary > div:last-child {
+  border-bottom: none;
+}
+
+.concern-temporary-summary span {
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.concern-temporary-summary strong {
+  font-size: 13px;
+  font-weight: 600;
+
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.concern-temporary-review .concern-form-notice {
+  text-align: left;
+}
+
+/* Smaller Desktop */
+
+@media (max-width: 1200px) {
+  .concern-submission-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .concern-form-sidebar {
+    display: grid;
+
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    align-items: start;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .concern-form-card {
+    padding: 19px;
+  }
+
+  .concern-form-field-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .concern-form-sidebar {
+    display: flex;
+  }
+
+  .concern-form-actions {
+    flex-direction: column;
+    padding: 18px;
+  }
+
+  .concern-form-actions button {
+    width: 100%;
+  }
+
+  .concern-sample-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .concern-declaration {
+    padding: 15px;
+  }
+
+  .concern-temporary-review {
+    padding: 22px;
+  }
+
+  .concern-temporary-summary {
+    padding: 18px;
+  }
+
+  .concern-form-notice {
+    padding: 16px;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .concern-form-field input,
+  .concern-form-field select,
+  .concern-form-field textarea {
+    transition: none;
+  }
+}

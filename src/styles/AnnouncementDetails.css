@@ -1,0 +1,664 @@
+/* ========================================
+   BARANGAYCONNECT - ANNOUNCEMENT DETAILS
+======================================== */
+
+/* Back Navigation */
+
+.announcement-details-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 700;
+
+  margin-bottom: 22px;
+}
+
+.announcement-details-back:hover {
+  text-decoration: underline;
+}
+
+/* Announcement Hero Banner */
+
+.announcement-detail-hero {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+
+  min-height: 260px;
+  padding: 38px;
+
+  color: white;
+
+  border-radius: 20px;
+  box-shadow: var(--shadow-md);
+
+  overflow: hidden;
+}
+
+.announcement-detail-hero.green {
+  background: linear-gradient(
+    120deg,
+    #064e3b,
+    #047857,
+    #10b981
+  );
+}
+
+.announcement-detail-hero.blue {
+  background: linear-gradient(
+    120deg,
+    #1e3a8a,
+    #2563eb,
+    #3b82f6
+  );
+}
+
+.announcement-detail-hero.orange {
+  background: linear-gradient(
+    120deg,
+    #78350f,
+    #b45309,
+    #d97706
+  );
+}
+
+/* Decorative Background */
+
+.announcement-detail-decoration {
+  position: absolute;
+
+  right: -30px;
+  bottom: -70px;
+
+  color: rgba(255, 255, 255, 0.1);
+
+  transform: rotate(-15deg);
+  pointer-events: none;
+}
+
+.announcement-detail-hero-content {
+  position: relative;
+  z-index: 1;
+
+  flex: 1;
+  min-width: 0;
+  max-width: 700px;
+}
+
+/* Category Badge */
+
+.announcement-detail-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 7px 13px;
+  margin-bottom: 18px;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50px;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.announcement-detail-hero h1 {
+  color: white;
+
+  font-size: clamp(27px, 4vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.7px;
+
+  margin-bottom: 16px;
+}
+
+.announcement-detail-hero-content > p {
+  color: #f1f5f9;
+
+  font-size: 14px;
+  line-height: 1.9;
+
+  margin-bottom: 24px;
+}
+
+/* Publication Metadata */
+
+.announcement-detail-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.announcement-detail-meta > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.announcement-detail-meta svg {
+  flex-shrink: 0;
+}
+
+/* Main Hero Icon */
+
+.announcement-detail-hero-icon {
+  position: relative;
+  z-index: 1;
+
+  display: grid;
+  place-items: center;
+
+  width: 120px;
+  height: 120px;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 28px;
+
+  flex-shrink: 0;
+}
+
+/* Main Layout */
+
+.announcement-detail-layout {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.8fr)
+    minmax(0, 1fr);
+
+  align-items: start;
+  gap: 24px;
+
+  margin-top: 28px;
+}
+
+.announcement-detail-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+
+  min-width: 0;
+}
+
+/* Main Article and Office Card */
+
+.announcement-detail-article,
+.announcement-detail-office {
+  min-width: 0;
+  padding: 28px;
+
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+/* Section Heading */
+
+.announcement-detail-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding-bottom: 22px;
+  margin-bottom: 25px;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.announcement-detail-heading-icon {
+  display: grid;
+  place-items: center;
+
+  width: 48px;
+  height: 48px;
+
+  background: var(--primary-light);
+  color: var(--primary);
+
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.announcement-detail-heading h2 {
+  font-size: 17px;
+  font-weight: 800;
+
+  margin-bottom: 5px;
+}
+
+.announcement-detail-heading p {
+  font-size: 11px;
+}
+
+/* Article Introduction */
+
+.announcement-detail-introduction {
+  margin-bottom: 30px;
+}
+
+.announcement-detail-introduction h2 {
+  font-size: 23px;
+  font-weight: 800;
+
+  margin-bottom: 15px;
+}
+
+.announcement-detail-introduction p {
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* Full Announcement Content */
+
+.announcement-detail-body {
+  padding: 24px;
+
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.announcement-detail-body h3 {
+  font-size: 16px;
+  font-weight: 800;
+
+  margin-bottom: 14px;
+}
+
+.announcement-detail-body p {
+  color: #475569;
+
+  font-size: 14px;
+  line-height: 2;
+
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* Resident Reminder */
+
+.announcement-detail-reminder {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+
+  padding: 20px;
+  margin-top: 25px;
+
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+}
+
+.announcement-detail-reminder > svg {
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.announcement-detail-reminder strong {
+  display: block;
+
+  color: #1e40af;
+  font-size: 13px;
+
+  margin-bottom: 7px;
+}
+
+.announcement-detail-reminder p {
+  color: #475569;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* Announcement Source */
+
+.announcement-detail-source {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  padding-top: 25px;
+  margin-top: 25px;
+
+  border-top: 1px solid var(--border);
+}
+
+.announcement-detail-source-icon {
+  display: grid;
+  place-items: center;
+
+  width: 55px;
+  height: 55px;
+
+  background: var(--primary-light);
+  color: var(--primary);
+
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.announcement-detail-source span {
+  color: var(--text-secondary);
+  font-size: 10px;
+}
+
+.announcement-detail-source h3 {
+  font-size: 15px;
+  font-weight: 800;
+
+  margin: 4px 0;
+}
+
+.announcement-detail-source p {
+  font-size: 11px;
+}
+
+/* Announcement Overview */
+
+.announcement-detail-summary {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.announcement-detail-summary-header {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding: 23px;
+
+  background: linear-gradient(
+    120deg,
+    #064e3b,
+    #047857
+  );
+
+  color: white;
+}
+
+.announcement-detail-summary-header > svg {
+  color: #a7f3d0;
+  flex-shrink: 0;
+}
+
+.announcement-detail-summary-header h2 {
+  color: white;
+  font-size: 16px;
+  font-weight: 800;
+
+  margin-bottom: 5px;
+}
+
+.announcement-detail-summary-header p {
+  color: #d1fae5;
+  font-size: 11px;
+}
+
+.announcement-detail-summary-body {
+  padding: 22px;
+}
+
+.announcement-detail-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+
+  padding: 16px 0;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.announcement-detail-summary-row:last-child {
+  border-bottom: none;
+}
+
+.announcement-detail-summary-row > span {
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.announcement-detail-summary-row > strong {
+  max-width: 60%;
+
+  font-size: 12px;
+  font-weight: 700;
+  text-align: right;
+
+  overflow-wrap: anywhere;
+}
+
+/* Barangay Office Information */
+
+.announcement-office-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  padding: 15px 0;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.announcement-office-item > span {
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.announcement-office-item > strong {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.announcement-detail-office .btn-secondary {
+  width: 100%;
+
+  margin-top: 22px;
+
+  font-size: 12px;
+}
+
+/* Related Announcements */
+
+.announcement-related-section {
+  margin-top: 35px;
+}
+
+.announcement-related-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+
+  margin-bottom: 22px;
+}
+
+.announcement-related-heading h2 {
+  font-size: 21px;
+  font-weight: 800;
+
+  margin-bottom: 7px;
+}
+
+.announcement-related-heading p {
+  font-size: 12px;
+}
+
+.announcement-related-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.announcement-related-link:hover {
+  text-decoration: underline;
+}
+
+.announcement-related-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 22px;
+}
+
+/* Navigation Actions */
+
+.announcement-detail-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  padding: 25px;
+  margin-top: 28px;
+
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.announcement-detail-actions > a {
+  font-size: 12px;
+}
+
+/* Prototype Disclaimer */
+
+.announcement-detail-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  padding: 20px;
+  margin-top: 24px;
+
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+}
+
+.announcement-detail-disclaimer > svg {
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.announcement-detail-disclaimer strong {
+  display: block;
+
+  color: #1e40af;
+  font-size: 12px;
+
+  margin-bottom: 6px;
+}
+
+.announcement-detail-disclaimer p {
+  color: #475569;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* Smaller Desktop */
+
+@media (max-width: 1200px) {
+  .announcement-detail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .announcement-detail-sidebar {
+    display: grid;
+
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    align-items: start;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .announcement-detail-hero {
+    flex-direction: column;
+    align-items: flex-start;
+
+    min-height: auto;
+    padding: 25px;
+  }
+
+  .announcement-detail-hero-icon {
+    display: none;
+  }
+
+  .announcement-detail-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .announcement-detail-article,
+  .announcement-detail-office {
+    padding: 20px;
+  }
+
+  .announcement-detail-introduction h2 {
+    font-size: 20px;
+  }
+
+  .announcement-detail-body {
+    padding: 18px;
+  }
+
+  .announcement-detail-body p {
+    font-size: 13px;
+  }
+
+  .announcement-detail-sidebar {
+    display: flex;
+  }
+
+  .announcement-related-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .announcement-detail-actions {
+    flex-direction: column;
+    padding: 18px;
+  }
+
+  .announcement-detail-actions > a {
+    width: 100%;
+  }
+
+  .announcement-detail-disclaimer {
+    padding: 16px;
+  }
+}

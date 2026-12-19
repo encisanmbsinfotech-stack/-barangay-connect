@@ -1,0 +1,289 @@
+/* ========================================
+   BARANGAYCONNECT - RESIDENT SIDEBAR
+======================================== */
+
+.resident-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 1100;
+
+  width: 270px;
+  height: 100vh;
+  height: 100dvh;
+
+  display: flex;
+  flex-direction: column;
+
+  background: #0f172a;
+  color: #cbd5e1;
+
+  border-right: 1px solid #1e293b;
+}
+
+/* Sidebar Branding */
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 25px 18px;
+  border-bottom: 1px solid #1e293b;
+}
+
+.sidebar-brand-link {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.sidebar-brand-icon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+
+  background: var(--primary);
+  color: white;
+
+  border-radius: 11px;
+  flex-shrink: 0;
+}
+
+.sidebar-brand-name {
+  display: block;
+  color: white;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.sidebar-brand-subtitle {
+  display: block;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.sidebar-close {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #cbd5e1;
+}
+
+/* Resident Profile */
+
+.sidebar-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin: 20px 15px;
+  padding: 14px 12px;
+
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+}
+
+.sidebar-avatar {
+  width: 42px;
+  height: 42px;
+
+  display: grid;
+  place-items: center;
+
+  background: #d1fae5;
+  color: #065f46;
+
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.sidebar-profile-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.sidebar-profile-info h3 {
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.sidebar-profile-info p {
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+.sidebar-status {
+  width: 9px;
+  height: 9px;
+
+  background: #34d399;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Navigation */
+
+.sidebar-navigation {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 4px 14px 20px;
+
+  scrollbar-width: thin;
+  scrollbar-color: #334155 transparent;
+}
+
+.sidebar-group {
+  margin-bottom: 24px;
+}
+
+.sidebar-group-label {
+  padding-left: 12px;
+  margin-bottom: 10px;
+
+  color: #94a3b8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 12px 13px;
+  margin-bottom: 5px;
+
+  border-radius: 9px;
+  color: #cbd5e1;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  transition: var(--transition);
+}
+
+.sidebar-link svg {
+  flex-shrink: 0;
+}
+
+.sidebar-link:hover {
+  background: #1e293b;
+  color: white;
+}
+
+/* Active Navigation */
+
+.sidebar-link.active {
+  background: var(--primary);
+  color: white;
+  font-weight: 700;
+
+  box-shadow: 0 4px 12px rgba(4, 120, 87, 0.2);
+}
+
+/* Sidebar Footer */
+
+.sidebar-footer {
+  padding: 16px 15px 20px;
+  border-top: 1px solid #1e293b;
+}
+
+.sidebar-logout {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 12px 13px;
+  margin-bottom: 15px;
+
+  border-radius: 9px;
+  color: #fca5a5;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  transition: var(--transition);
+}
+
+.sidebar-logout:hover {
+  background: rgba(220, 38, 38, 0.12);
+  color: #fecaca;
+}
+
+.sidebar-version {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+
+  padding-left: 12px;
+
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+.resident-sidebar a:focus-visible,
+.resident-sidebar button:focus-visible {
+  outline-color: #a7f3d0;
+}
+
+/* Mobile Overlay */
+
+.sidebar-overlay {
+  display: none;
+}
+
+/* Responsive Sidebar */
+
+@media (max-width: 960px) {
+  .resident-sidebar {
+    transform: translateX(-100%);
+    visibility: hidden;
+
+    transition:
+      transform 0.25s ease,
+      visibility 0.25s;
+  }
+
+  .resident-sidebar.sidebar-open {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .sidebar-close {
+    display: grid;
+    place-items: center;
+  }
+
+  .sidebar-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 1050;
+
+    background: rgba(15, 23, 42, 0.6);
+    border: none;
+  }
+
+  .sidebar-brand-name {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .resident-sidebar,
+  .sidebar-link,
+  .sidebar-logout {
+    transition: none;
+  }
+}

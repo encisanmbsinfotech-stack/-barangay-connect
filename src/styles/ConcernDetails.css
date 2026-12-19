@@ -1,0 +1,425 @@
+/* ========================================
+   BARANGAYCONNECT - CONCERN DETAILS
+======================================== */
+
+/* Concern Banner */
+
+.concern-details-banner {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  padding: 30px;
+  margin: 25px 0;
+
+  background: linear-gradient(
+    120deg,
+    #064e3b,
+    #047857,
+    #059669
+  );
+
+  border-radius: 18px;
+
+  box-shadow: var(--shadow-md);
+}
+
+.concern-details-banner-icon {
+  display: grid;
+  place-items: center;
+
+  width: 72px;
+  height: 72px;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+
+  flex-shrink: 0;
+}
+
+.concern-details-banner-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.concern-details-banner-content > span {
+  color: #a7f3d0;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.concern-details-banner-content h2 {
+  color: white;
+
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 800;
+
+  margin: 7px 0;
+
+  overflow-wrap: anywhere;
+}
+
+.concern-details-banner-content p {
+  color: #d1fae5;
+  font-size: 13px;
+}
+
+/* Main Layout */
+
+.concern-details-layout {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.8fr)
+    minmax(0, 1fr);
+
+  align-items: start;
+  gap: 24px;
+}
+
+.concern-details-main,
+.concern-details-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  min-width: 0;
+}
+
+/* Shared Cards */
+
+.concern-details-card {
+  padding: 25px;
+
+  background: white;
+
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.concern-details-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  margin-bottom: 24px;
+}
+
+.concern-details-card-icon {
+  display: grid;
+  place-items: center;
+
+  width: 46px;
+  height: 46px;
+
+  background: var(--primary-light);
+  color: var(--primary);
+
+  border-radius: 11px;
+  flex-shrink: 0;
+}
+
+.concern-details-card-heading h2 {
+  font-size: 17px;
+  font-weight: 800;
+
+  margin-bottom: 5px;
+}
+
+.concern-details-card-heading p {
+  font-size: 12px;
+}
+
+/* Information Grid */
+
+.concern-details-information {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 20px;
+}
+
+.concern-details-information > div {
+  padding: 16px;
+
+  background: #f8fafc;
+
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+
+.concern-details-information span {
+  display: block;
+
+  color: var(--text-secondary);
+
+  font-size: 11px;
+  font-weight: 600;
+
+  margin-bottom: 8px;
+}
+
+.concern-details-information strong {
+  font-size: 13px;
+  font-weight: 700;
+
+  overflow-wrap: anywhere;
+}
+
+.concern-details-information p {
+  color: var(--text-primary);
+
+  font-size: 13px;
+  line-height: 1.9;
+
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.concern-details-full {
+  grid-column: 1 / -1;
+}
+
+/* Resident Information */
+
+.concern-details-resident {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+
+  padding: 20px;
+  margin-bottom: 23px;
+
+  background: var(--primary-light);
+
+  border: 1px solid #a7f3d0;
+  border-radius: 12px;
+}
+
+.concern-details-avatar {
+  display: grid;
+  place-items: center;
+
+  width: 65px;
+  height: 65px;
+
+  background: var(--primary);
+  color: white;
+
+  border-radius: 50%;
+
+  font-size: 23px;
+  font-weight: 800;
+
+  flex-shrink: 0;
+}
+
+.concern-details-resident h3 {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.concern-details-resident p {
+  font-size: 12px;
+  margin: 5px 0;
+}
+
+.concern-details-resident span {
+  color: var(--primary);
+
+  font-size: 10px;
+  font-weight: 800;
+}
+
+/* Summary */
+
+.concern-details-summary {
+  display: flex;
+  flex-direction: column;
+}
+
+.concern-details-summary > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+
+  padding: 16px 0;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.concern-details-summary > div:first-child {
+  padding-top: 0;
+}
+
+.concern-details-summary > div:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.concern-details-summary > div > span:not(
+  .concern-status-badge
+) {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: var(--text-secondary);
+
+  font-size: 12px;
+}
+
+.concern-details-summary strong {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+/* Status Message */
+
+.concern-details-status-message {
+  padding: 24px;
+
+  background: var(--primary-light);
+
+  border: 1px solid #a7f3d0;
+  border-radius: 14px;
+}
+
+.concern-details-status-message > svg {
+  color: var(--primary);
+
+  margin-bottom: 14px;
+}
+
+.concern-details-status-message h3 {
+  color: var(--primary-dark);
+
+  font-size: 16px;
+  font-weight: 800;
+
+  margin-bottom: 10px;
+}
+
+.concern-details-status-message p {
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* Help Card */
+
+.concern-details-help-text {
+  font-size: 13px;
+  line-height: 1.9;
+
+  margin-bottom: 18px;
+}
+
+.concern-details-help-button {
+  width: 100%;
+
+  font-size: 12px;
+}
+
+/* Navigation */
+
+.concern-details-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  margin-top: 27px;
+}
+
+.concern-details-actions a {
+  font-size: 13px;
+}
+
+/* Academic Notice */
+
+.concern-details-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  padding: 20px;
+  margin-top: 25px;
+
+  background: #eff6ff;
+
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+}
+
+.concern-details-notice > svg {
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.concern-details-notice strong {
+  display: block;
+
+  color: #1e40af;
+
+  font-size: 13px;
+
+  margin-bottom: 7px;
+}
+
+.concern-details-notice p {
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1200px) {
+  .concern-details-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .concern-details-sidebar {
+    display: grid;
+
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .concern-details-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .concern-details-banner {
+    flex-wrap: wrap;
+
+    padding: 22px;
+  }
+
+  .concern-details-card {
+    padding: 19px;
+  }
+
+  .concern-details-information {
+    grid-template-columns: 1fr;
+  }
+
+  .concern-details-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .concern-details-actions a {
+    width: 100%;
+  }
+}

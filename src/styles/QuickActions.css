@@ -1,0 +1,231 @@
+/* ========================================
+   BARANGAYCONNECT - QUICK SERVICE ACTIONS
+======================================== */
+
+.dashboard-quick-actions {
+  margin-top: 30px;
+}
+
+/* Section Heading */
+
+.quick-actions-heading {
+  margin-bottom: 20px;
+}
+
+.quick-actions-heading h2 {
+  color: var(--text-primary);
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  margin-bottom: 5px;
+}
+
+.quick-actions-heading p {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+/* Quick Actions Grid */
+
+.quick-actions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* Action Card */
+
+.quick-action-card {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  min-width: 0;
+  min-height: 110px;
+  padding: 20px;
+
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+
+  box-shadow: var(--shadow-sm);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.quick-action-card:hover {
+  transform: translateY(-4px);
+  border-color: #a7f3d0;
+  box-shadow: var(--shadow-md);
+}
+
+/* Icon Container */
+
+.quick-action-icon {
+  width: 52px;
+  height: 52px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 13px;
+  flex-shrink: 0;
+
+  transition: transform 0.2s ease;
+}
+
+.quick-action-card:hover .quick-action-icon {
+  transform: scale(1.08);
+}
+
+/* Icon Colors */
+
+.quick-action-icon.green {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.quick-action-icon.blue {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.quick-action-icon.amber {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.quick-action-icon.purple {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+.quick-action-icon.teal {
+  background: #ccfbf1;
+  color: #0f766e;
+}
+
+.quick-action-icon.rose {
+  background: #ffe4e6;
+  color: #e11d48;
+}
+
+/* Action Content */
+
+.quick-action-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.quick-action-content h3 {
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.quick-action-content p {
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Arrow Indicator */
+
+.quick-action-arrow {
+  align-self: flex-start;
+  color: #94a3b8;
+  flex-shrink: 0;
+
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.quick-action-card:hover .quick-action-arrow {
+  color: var(--primary);
+  transform: translate(2px, -2px);
+}
+
+.quick-action-card:hover h3 {
+  color: var(--primary);
+}
+
+/* Smaller Desktop */
+
+@media (max-width: 1250px) {
+  .quick-actions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Tablet */
+
+@media (max-width: 960px) {
+  .quick-action-card {
+    padding: 18px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .dashboard-quick-actions {
+    margin-top: 24px;
+  }
+
+  .quick-actions-heading h2 {
+    font-size: 19px;
+  }
+
+  .quick-actions-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .quick-action-card {
+    min-height: 90px;
+    padding: 16px;
+    gap: 14px;
+  }
+
+  .quick-action-icon {
+    width: 46px;
+    height: 46px;
+  }
+
+  .quick-action-icon svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .quick-action-content h3 {
+    font-size: 13px;
+  }
+
+  .quick-action-content p {
+    font-size: 12px;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .quick-action-card,
+  .quick-action-icon,
+  .quick-action-arrow {
+    transition: none;
+  }
+
+  .quick-action-card:hover,
+  .quick-action-card:hover .quick-action-icon,
+  .quick-action-card:hover .quick-action-arrow {
+    transform: none;
+  }
+}

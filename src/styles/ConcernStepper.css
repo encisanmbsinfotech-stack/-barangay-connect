@@ -1,0 +1,123 @@
+/* ========================================
+   BARANGAYCONNECT - CONCERN STEPPER
+======================================== */
+
+.concern-stepper {
+  padding: 24px;
+  margin: 25px 0;
+
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.concern-stepper-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 20px;
+  list-style: none;
+}
+
+.concern-step {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.concern-step-number {
+  display: grid;
+  place-items: center;
+
+  width: 43px;
+  height: 43px;
+
+  background: #f1f5f9;
+  color: #64748b;
+
+  border: 1px solid var(--border);
+  border-radius: 50%;
+
+  font-size: 15px;
+  font-weight: 800;
+
+  flex-shrink: 0;
+}
+
+.concern-step-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.concern-step-content strong {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.concern-step-content span {
+  color: var(--text-secondary);
+  font-size: 10px;
+}
+
+/* Active Step */
+
+.concern-step.active .concern-step-number {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+
+  box-shadow: 0 0 0 4px #d1fae5;
+}
+
+.concern-step.active .concern-step-content strong {
+  color: var(--primary);
+}
+
+/* Completed Step */
+
+.concern-step.completed .concern-step-number {
+  background: #d1fae5;
+  color: var(--primary);
+  border-color: #a7f3d0;
+}
+
+.concern-step.completed .concern-step-content strong {
+  color: var(--primary);
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .concern-stepper {
+    padding: 18px 10px;
+  }
+
+  .concern-stepper-list {
+    gap: 8px;
+  }
+
+  .concern-step {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .concern-step-number {
+    width: 36px;
+    height: 36px;
+
+    font-size: 12px;
+  }
+
+  .concern-step-content strong {
+    font-size: 10px;
+  }
+
+  .concern-step-content span {
+    display: none;
+  }
+}

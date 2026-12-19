@@ -1,0 +1,133 @@
+/* ========================================
+   BARANGAYCONNECT - REQUEST STEPPER
+======================================== */
+
+.request-stepper {
+  padding: 26px;
+  margin-bottom: 26px;
+
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.request-stepper-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+
+  list-style: none;
+}
+
+/* Individual Step */
+
+.request-step {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  min-width: 0;
+}
+
+/* Step Circle */
+
+.request-step-circle {
+  width: 44px;
+  height: 44px;
+
+  display: grid;
+  place-items: center;
+
+  background: #f1f5f9;
+  color: #64748b;
+
+  border: 2px solid #e2e8f0;
+  border-radius: 50%;
+
+  font-size: 15px;
+  font-weight: 800;
+
+  flex-shrink: 0;
+}
+
+/* Active Step */
+
+.request-step.active .request-step-circle {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+
+  box-shadow: 0 0 0 5px #d1fae5;
+}
+
+.request-step.active h3 {
+  color: var(--primary);
+}
+
+/* Completed Step */
+
+.request-step.completed .request-step-circle {
+  background: #d1fae5;
+  color: var(--primary);
+  border-color: #a7f3d0;
+}
+
+/* Step Information */
+
+.request-step-content {
+  min-width: 0;
+}
+
+.request-step-content h3 {
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 700;
+
+  margin-bottom: 4px;
+}
+
+.request-step-content p {
+  color: var(--text-secondary);
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.request-step.upcoming h3 {
+  color: var(--text-secondary);
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .request-stepper {
+    padding: 20px 12px;
+  }
+
+  .request-stepper-list {
+    gap: 10px;
+  }
+
+  .request-step {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .request-step-circle {
+    width: 38px;
+    height: 38px;
+    font-size: 13px;
+  }
+
+  .request-step-content h3 {
+    font-size: 11px;
+  }
+
+  .request-step-content p {
+    display: none;
+  }
+}

@@ -1,0 +1,202 @@
+/* ========================================
+   BARANGAYCONNECT - SERVICES SECTION
+======================================== */
+
+.services-section {
+  padding: 90px 0;
+  background: var(--background);
+  scroll-margin-top: 100px;
+}
+
+/* Section Heading */
+
+.services-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 48px;
+}
+
+.section-label {
+  display: inline-block;
+  padding: 7px 16px;
+  margin-bottom: 16px;
+  border-radius: 50px;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.services-heading h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.8px;
+  margin-bottom: 16px;
+}
+
+.services-heading p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Services Grid */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* Service Card */
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: #a7f3d0;
+  box-shadow: var(--shadow-md);
+}
+
+/* Service Icons */
+
+.service-icon {
+  width: 60px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  margin-bottom: 22px;
+}
+
+.service-icon.green {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.service-icon.blue {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.service-icon.orange {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.service-icon.purple {
+  background: #f3e8ff;
+  color: #9333ea;
+}
+
+.service-icon.teal {
+  background: #ccfbf1;
+  color: #0f766e;
+}
+
+.service-icon.red {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* Card Content */
+
+.service-card h3 {
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+/* Service Links */
+
+.service-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.service-link svg {
+  transition: transform 0.2s ease;
+}
+
+.service-link:hover {
+  color: var(--primary-dark);
+}
+
+.service-link:hover svg {
+  transform: translateX(5px);
+}
+
+/* Tablet */
+
+@media (max-width: 960px) {
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .services-section {
+    padding: 65px 0;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .services-section {
+    padding: 48px 0;
+  }
+
+  .services-heading {
+    margin-bottom: 32px;
+  }
+
+  .service-card {
+    padding: 24px;
+  }
+
+  .services-heading p {
+    font-size: 14px;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .service-card,
+  .service-link svg {
+    transition: none;
+  }
+
+  .service-card:hover,
+  .service-link:hover svg {
+    transform: none;
+  }
+}

@@ -1,0 +1,179 @@
+.faq-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-item {
+  background: white;
+
+  border: 1px solid var(--border);
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  box-shadow: var(--shadow-sm);
+
+  transition: var(--transition);
+}
+
+.faq-item:hover {
+  border-color: #a7f3d0;
+}
+
+.faq-item.open {
+  border-color: #6ee7b7;
+}
+
+.faq-question-heading {
+  margin: 0;
+}
+
+.faq-question {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  width: 100%;
+
+  padding: 19px;
+
+  background: white;
+
+  border: none;
+
+  text-align: left;
+}
+
+.faq-item.open .faq-question {
+  background: #f0fdf4;
+}
+
+.faq-question-icon {
+  display: grid;
+  place-items: center;
+
+  width: 42px;
+  height: 42px;
+
+  background: var(--primary-light);
+  color: var(--primary);
+
+  border-radius: 10px;
+
+  flex-shrink: 0;
+}
+
+.faq-question-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.faq-question-content span {
+  display: block;
+
+  color: var(--primary);
+
+  font-size: 10px;
+  font-weight: 700;
+
+  margin-bottom: 5px;
+}
+
+.faq-question-content strong {
+  display: block;
+
+  color: var(--text-primary);
+
+  font-size: 14px;
+  font-weight: 700;
+
+  line-height: 1.6;
+}
+
+.faq-chevron {
+  color: var(--text-secondary);
+
+  flex-shrink: 0;
+
+  transition: transform 0.2s ease;
+}
+
+.faq-item.open .faq-chevron {
+  color: var(--primary);
+
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  padding: 20px 24px 24px 75px;
+
+  border-top: 1px solid var(--border);
+}
+
+.faq-answer[hidden] {
+  display: none;
+}
+
+.faq-answer p {
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.faq-empty-state {
+  padding: 45px 20px;
+
+  background: white;
+
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  text-align: center;
+}
+
+.faq-empty-icon {
+  display: grid;
+  place-items: center;
+
+  width: 75px;
+  height: 75px;
+
+  margin: 0 auto 20px;
+
+  background: var(--primary-light);
+  color: var(--primary);
+
+  border-radius: 50%;
+}
+
+.faq-empty-state h3 {
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.faq-empty-state p {
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+  .faq-question {
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .faq-question-content strong {
+    font-size: 13px;
+  }
+
+  .faq-answer {
+    padding: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-item,
+  .faq-chevron {
+    transition: none;
+  }
+}

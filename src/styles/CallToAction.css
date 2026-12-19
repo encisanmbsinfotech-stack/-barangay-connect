@@ -1,0 +1,141 @@
+/* ========================================
+   BARANGAYCONNECT - CALL TO ACTION
+======================================== */
+
+.cta-section {
+  padding: 30px 0 90px;
+  background: var(--background);
+}
+
+.cta-card {
+  position: relative;
+  overflow: hidden;
+  padding: 65px;
+  border-radius: 24px;
+  background: linear-gradient(
+    120deg,
+    #064e3b,
+    #047857,
+    #059669
+  );
+  box-shadow: var(--shadow-md);
+}
+
+/* Decorative Icon */
+
+.cta-decoration {
+  position: absolute;
+  right: 60px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgba(255, 255, 255, 0.09);
+  pointer-events: none;
+}
+
+/* Content */
+
+.cta-content {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+}
+
+.cta-label {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #a7f3d0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.cta-content h2 {
+  color: var(--white);
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -1px;
+  margin-bottom: 20px;
+}
+
+.cta-content p {
+  max-width: 550px;
+  color: #d1fae5;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+/* CTA Button */
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 24px;
+  border-radius: 10px;
+  background: var(--white);
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 700;
+  transition: var(--transition);
+}
+
+.cta-button:hover {
+  background: var(--primary-light);
+  transform: translateY(-3px);
+}
+
+/* Tablet */
+
+@media (max-width: 960px) {
+  .cta-section {
+    padding-bottom: 65px;
+  }
+
+  .cta-card {
+    padding: 48px;
+  }
+
+  .cta-decoration {
+    right: 20px;
+    opacity: 0.6;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .cta-section {
+    padding: 20px 0 48px;
+  }
+
+  .cta-card {
+    padding: 36px 24px;
+    text-align: center;
+    border-radius: 18px;
+  }
+
+  .cta-content p {
+    font-size: 14px;
+  }
+
+  .cta-decoration {
+    right: -70px;
+  }
+
+  .cta-button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cta-button {
+    transition: none;
+  }
+
+  .cta-button:hover {
+    transform: none;
+  }
+}

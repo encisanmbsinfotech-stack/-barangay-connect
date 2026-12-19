@@ -1,0 +1,74 @@
+/* ========================================
+   BARANGAYCONNECT
+   SHARED RESPONSIVE UTILITIES
+======================================== */
+
+/* Responsive Container */
+
+.container {
+  min-width: 0;
+}
+
+/* Flexible Media */
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ========================================
+   TABLET DEVICES
+======================================== */
+
+@media (max-width: 768px) {
+
+  .container {
+    width: 92%;
+  }
+
+}
+
+/* ========================================
+   MOBILE DEVICES
+======================================== */
+
+@media (max-width: 600px) {
+
+  .container {
+    width: 92%;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    min-height: 44px;
+
+    text-align: center;
+
+    white-space: normal;
+  }
+
+  input,
+  select,
+  textarea {
+    max-width: 100%;
+  }
+
+}
+
+/* ========================================
+   SMALL MOBILE DEVICES
+======================================== */
+
+@media (max-width: 360px) {
+
+  .container {
+    width: 94%;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    padding: 11px 15px;
+  }
+
+}

@@ -1,0 +1,441 @@
+/* ========================================
+   BARANGAYCONNECT - CONCERN CONFIRMATION
+======================================== */
+
+/* Success Banner */
+
+.concern-success-banner {
+  position: relative;
+
+  padding: 45px 30px;
+
+  background: linear-gradient(
+    135deg,
+    #064e3b,
+    #047857,
+    #059669
+  );
+
+  border-radius: 20px;
+  box-shadow: var(--shadow-md);
+
+  text-align: center;
+  overflow: hidden;
+}
+
+.concern-success-decoration {
+  position: absolute;
+
+  right: -35px;
+  bottom: -55px;
+
+  color: rgba(255, 255, 255, 0.09);
+
+  transform: rotate(-15deg);
+  pointer-events: none;
+}
+
+.concern-success-banner > :not(
+  .concern-success-decoration
+) {
+  position: relative;
+  z-index: 1;
+}
+
+.concern-success-icon {
+  display: grid;
+  place-items: center;
+
+  width: 90px;
+  height: 90px;
+
+  margin: 0 auto 22px;
+
+  background: white;
+  color: var(--primary);
+
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 0 10px rgba(255, 255, 255, 0.12);
+
+  animation: concernSuccessEntrance
+    0.45s ease-out both;
+}
+
+@keyframes concernSuccessEntrance {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.concern-success-label {
+  display: inline-flex;
+
+  padding: 7px 13px;
+  margin-bottom: 15px;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50px;
+
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+}
+
+.concern-success-banner h2 {
+  color: white;
+
+  font-size: clamp(24px, 4vw, 36px);
+  font-weight: 800;
+
+  margin-bottom: 15px;
+}
+
+.concern-success-banner > p {
+  max-width: 600px;
+
+  margin: 0 auto;
+
+  color: #d1fae5;
+
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* Reference Number */
+
+.concern-success-reference {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  width: fit-content;
+  max-width: 100%;
+
+  padding: 24px 38px;
+  margin: 28px auto;
+
+  background: rgba(255, 255, 255, 0.13);
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 15px;
+}
+
+.concern-success-reference > span:first-child {
+  color: #d1fae5;
+  font-size: 12px;
+}
+
+.concern-success-reference > strong {
+  color: white;
+
+  font-size: clamp(22px, 4vw, 30px);
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.concern-success-notice {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 8px;
+
+  color: #d1fae5;
+  font-size: 11px;
+}
+
+.concern-success-notice svg {
+  flex-shrink: 0;
+}
+
+/* Confirmation Layout */
+
+.concern-confirmation-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  align-items: start;
+  gap: 25px;
+
+  margin-top: 28px;
+}
+
+.concern-confirmation-card {
+  min-width: 0;
+  padding: 26px;
+
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.concern-confirmation-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding-bottom: 20px;
+  margin-bottom: 22px;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.concern-confirmation-heading-icon {
+  display: grid;
+  place-items: center;
+
+  width: 48px;
+  height: 48px;
+
+  background: var(--primary-light);
+  color: var(--primary);
+
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.concern-confirmation-card-heading h2 {
+  font-size: 17px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.concern-confirmation-card-heading p {
+  font-size: 11px;
+}
+
+/* Confirmation Fields */
+
+.concern-confirmation-fields > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+
+  padding: 17px 0;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.concern-confirmation-fields > div:last-child {
+  border-bottom: none;
+}
+
+.concern-confirmation-fields > div > span:first-child {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.concern-confirmation-fields strong {
+  max-width: 60%;
+
+  font-size: 12px;
+  text-align: right;
+
+  overflow-wrap: anywhere;
+}
+
+/* Concern Timeline */
+
+.concern-confirmation-timeline {
+  list-style: none;
+}
+
+.concern-confirmation-stage {
+  position: relative;
+
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+
+  padding-bottom: 26px;
+}
+
+.concern-confirmation-stage:last-child {
+  padding-bottom: 0;
+}
+
+.concern-confirmation-stage:not(:last-child)::after {
+  content: "";
+
+  position: absolute;
+
+  left: 21px;
+  top: 44px;
+  bottom: 0;
+
+  width: 2px;
+
+  background: var(--border);
+}
+
+.concern-confirmation-stage-icon {
+  display: grid;
+  place-items: center;
+
+  width: 44px;
+  height: 44px;
+
+  background: #f1f5f9;
+  color: #94a3b8;
+
+  border: 1px solid var(--border);
+  border-radius: 50%;
+
+  flex-shrink: 0;
+}
+
+.concern-confirmation-stage.completed
+.concern-confirmation-stage-icon {
+  background: var(--primary);
+  color: white;
+
+  border-color: var(--primary);
+}
+
+.concern-confirmation-stage-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.concern-confirmation-stage-content > span {
+  color: var(--text-secondary);
+
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.concern-confirmation-stage-content h3 {
+  font-size: 14px;
+  margin: 5px 0 7px;
+}
+
+.concern-confirmation-stage-content p {
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.concern-confirmation-stage-content small {
+  display: inline-flex;
+
+  padding: 4px 9px;
+  margin-top: 9px;
+
+  background: #f1f5f9;
+  color: #64748b;
+
+  border-radius: 50px;
+
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.concern-confirmation-stage.completed small {
+  background: #d1fae5;
+  color: var(--primary);
+}
+
+/* Timeline Reminder */
+
+.concern-timeline-reminder {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+
+  padding: 15px;
+  margin-top: 24px;
+
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 9px;
+}
+
+.concern-timeline-reminder svg {
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.concern-timeline-reminder p {
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* Confirmation Actions */
+
+.concern-confirmation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+
+  padding: 25px;
+  margin-top: 26px;
+
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.concern-confirmation-actions a {
+  font-size: 12px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1100px) {
+  .concern-confirmation-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .concern-success-banner {
+    padding: 32px 20px;
+  }
+
+  .concern-success-icon {
+    width: 75px;
+    height: 75px;
+  }
+
+  .concern-success-reference {
+    padding: 20px;
+  }
+
+  .concern-confirmation-card {
+    padding: 19px;
+  }
+
+  .concern-confirmation-actions {
+    flex-direction: column;
+    padding: 18px;
+  }
+
+  .concern-confirmation-actions a {
+    width: 100%;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .concern-success-icon {
+    animation: none;
+  }
+}

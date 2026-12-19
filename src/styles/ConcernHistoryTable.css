@@ -1,0 +1,282 @@
+/* ========================================
+   BARANGAYCONNECT - CONCERN HISTORY TABLE
+======================================== */
+
+.concern-history-table-card {
+  margin-top: 25px;
+
+  background: white;
+
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-sm);
+
+  overflow: hidden;
+}
+
+.concern-history-table-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 25px;
+}
+
+.concern-history-table-icon {
+  display: grid;
+  place-items: center;
+
+  width: 48px;
+  height: 48px;
+
+  background: var(--primary-light);
+  color: var(--primary);
+
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.concern-history-table-heading h2 {
+  font-size: 17px;
+  font-weight: 800;
+
+  margin-bottom: 5px;
+}
+
+.concern-history-table-heading p {
+  font-size: 12px;
+}
+
+/* Table */
+
+.concern-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.concern-history-table {
+  width: 100%;
+  min-width: 1050px;
+
+  border-collapse: collapse;
+}
+
+.concern-history-table thead {
+  background: #f8fafc;
+}
+
+.concern-history-table th {
+  padding: 16px 18px;
+
+  color: #475569;
+
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+
+  font-size: 11px;
+  font-weight: 800;
+
+  text-align: left;
+  white-space: nowrap;
+}
+
+.concern-history-table td {
+  padding: 20px 18px;
+
+  border-bottom: 1px solid var(--border);
+
+  font-size: 12px;
+  vertical-align: middle;
+}
+
+.concern-history-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.concern-history-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Reference Number */
+
+.concern-table-reference {
+  color: var(--primary);
+
+  font-size: 11px;
+  font-weight: 800;
+
+  white-space: nowrap;
+}
+
+/* Concern Information */
+
+.concern-table-information {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  min-width: 190px;
+}
+
+.concern-table-item-icon {
+  display: grid;
+  place-items: center;
+
+  width: 38px;
+  height: 38px;
+
+  background: var(--primary-light);
+  color: var(--primary);
+
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+
+.concern-table-information > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.concern-table-information strong {
+  color: var(--text-primary);
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.concern-table-information span {
+  color: var(--text-secondary);
+  font-size: 10px;
+}
+
+/* Location and Date */
+
+.concern-table-meta {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+
+  color: var(--text-secondary);
+
+  font-size: 11px;
+}
+
+.concern-table-meta svg {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.concern-table-meta time {
+  white-space: nowrap;
+}
+
+/* View Details */
+
+.concern-table-view {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  padding: 8px 11px;
+
+  background: var(--primary-light);
+  color: var(--primary);
+
+  border: 1px solid #a7f3d0;
+  border-radius: 7px;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+.concern-table-view:hover {
+  background: var(--primary);
+  color: white;
+}
+
+/* Empty State */
+
+.concern-history-empty {
+  padding: 60px 25px;
+
+  border-top: 1px solid var(--border);
+
+  text-align: center;
+}
+
+.concern-history-empty-icon {
+  display: grid;
+  place-items: center;
+
+  width: 85px;
+  height: 85px;
+
+  margin: 0 auto 23px;
+
+  background: #f1f5f9;
+  color: #94a3b8;
+
+  border-radius: 50%;
+}
+
+.concern-history-empty h3 {
+  font-size: 21px;
+  font-weight: 800;
+
+  margin-bottom: 12px;
+}
+
+.concern-history-empty p {
+  max-width: 420px;
+
+  margin: 0 auto 23px;
+
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.concern-history-empty button {
+  font-size: 12px;
+}
+
+/* Table Footer */
+
+.concern-history-table-footer {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  padding: 20px 25px;
+
+  background: #f8fafc;
+
+  border-top: 1px solid var(--border);
+}
+
+.concern-history-table-footer svg {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.concern-history-table-footer p {
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .concern-history-table-heading,
+  .concern-history-table-footer {
+    padding: 19px;
+  }
+
+  .concern-history-empty {
+    padding: 40px 20px;
+  }
+}

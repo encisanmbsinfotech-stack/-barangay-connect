@@ -1,0 +1,203 @@
+/* ========================================
+   BARANGAYCONNECT - FEATURED ADVISORY
+======================================== */
+
+.featured-advisory {
+  position: relative;
+
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+
+  padding: 30px;
+  margin-top: 26px;
+
+  background: linear-gradient(
+    120deg,
+    #fffbeb,
+    #fef3c7
+  );
+
+  border: 1px solid #fcd34d;
+  border-left: 5px solid #d97706;
+  border-radius: 16px;
+
+  overflow: hidden;
+}
+
+/* Decorative Background */
+
+.featured-advisory-decoration {
+  position: absolute;
+  right: -20px;
+  bottom: -55px;
+
+  color: rgba(180, 83, 9, 0.07);
+
+  transform: rotate(-18deg);
+  pointer-events: none;
+}
+
+/* Featured Icon */
+
+.featured-advisory-icon {
+  position: relative;
+  z-index: 1;
+
+  display: grid;
+  place-items: center;
+
+  width: 76px;
+  height: 76px;
+
+  background: #fde68a;
+  color: #92400e;
+
+  border: 1px solid #fcd34d;
+  border-radius: 18px;
+
+  flex-shrink: 0;
+}
+
+/* Featured Content */
+
+.featured-advisory-content {
+  position: relative;
+  z-index: 1;
+
+  flex: 1;
+  min-width: 0;
+}
+
+.featured-advisory-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+
+  margin-bottom: 15px;
+}
+
+.featured-advisory-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 5px 10px;
+
+  background: #92400e;
+  color: white;
+
+  border-radius: 50px;
+
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+}
+
+.featured-advisory-category {
+  padding: 5px 10px;
+
+  background: #fffbeb;
+  color: #92400e;
+
+  border: 1px solid #fcd34d;
+  border-radius: 50px;
+
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.featured-advisory-content h2 {
+  color: #78350f;
+
+  font-size: clamp(20px, 3vw, 27px);
+  font-weight: 800;
+
+  margin-bottom: 12px;
+}
+
+.featured-advisory-content > p {
+  max-width: 650px;
+
+  color: #92400e;
+  font-size: 13px;
+  line-height: 1.9;
+
+  margin-bottom: 17px;
+}
+
+/* Publication Date */
+
+.featured-advisory-date {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #92400e;
+  font-size: 11px;
+  font-weight: 600;
+
+  margin-bottom: 20px;
+}
+
+/* Read Advisory Button */
+
+.featured-advisory-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 11px 17px;
+
+  background: #92400e;
+  color: white;
+
+  border-radius: 9px;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  transition: var(--transition);
+}
+
+.featured-advisory-button:hover {
+  background: #78350f;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .featured-advisory {
+    flex-direction: column;
+    gap: 18px;
+
+    padding: 22px;
+  }
+
+  .featured-advisory-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 13px;
+  }
+
+  .featured-advisory-icon svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .featured-advisory-button {
+    width: 100%;
+  }
+
+  .featured-advisory-decoration {
+    right: -80px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .featured-advisory-button {
+    transition: none;
+  }
+}
