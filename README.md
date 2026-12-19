@@ -196,7 +196,7 @@ software is installed:
 Open a terminal and run:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/encisanmbsinfotech-stack/-barangay-connect.git
 ```
 
 Alternatively, download the repository source files
